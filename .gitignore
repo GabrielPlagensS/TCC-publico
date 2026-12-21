@@ -1,0 +1,51 @@
+# Segredos e perfis locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+cookies*.json
+storage_state*.json
+perfil/
+.monitor-x/
+# Dados de pesquisa e modelos
+data/
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.sqlite*
+*.db
+modelo_treinado/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+# Ambiente local
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+diagnostico_x.png
+*.log
+*.bundle
+
+# Exportações e arquivos privados
+*.zip
+*.tsv
+*.jsonl.gz
+*.har
+*.bak
+*.pfx
+*.session
+*.pickle
+*.ndjson
+*.sav
+*.txt
+!requirements.txt
